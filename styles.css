@@ -1,0 +1,68 @@
+/* General Styles */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+header, footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1em 0;
+}
+
+main {
+    padding: 20px;
+}
+
+/* Sections */
+section {
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+h2, h3, h4 {
+    color: #333;
+}
+
+/* Header Navigation */
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+    background-color: #444; /* Darker background for nav */
+    overflow: hidden;
+}
+
+header nav ul li {
+    float: left; /* Arrange list items horizontally */
+}
+
+header nav ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    background-color: #555; /* Hover effect */
+}
+
+/* Adjust header padding to make space for nav if needed */
+header {
+    padding-bottom: 40px; /* Example padding adjustment */
+}
+
+/* Ensure main content doesn't overlap with fixed header if you choose to fix it */
+/* body.fixed-header main { padding-top: 100px; } */

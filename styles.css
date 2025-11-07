@@ -126,3 +126,12 @@ footer {
     transition: all 0.3s ease;
 }
 
+.contact_us {
+    max-width: 600px;
+    margin: 40px auto;
+    text-align: center;
+    background-color: #fff7f0;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}

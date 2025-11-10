@@ -24,6 +24,11 @@ header {
     background: linear-gradient(135deg, #d68a42, #b35c1e);
     color: white;
     padding: 30px 20px;
+    img {
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* optional */
+    }
+
 }
 
 header h1 {
